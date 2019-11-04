@@ -22,7 +22,7 @@ intro image and article(full text) image are added to new version.
                                      
 **only intro text:** If yes,this plugin will send intro text and intro image with read more link to users.If no, full text will be sent.                                      
                                            
-**read more link title:** A title for read more link that is shown in the sending e-mails.                                                 
+**read more link title:** A title for read more link that is shown in the sent e-mails.                                                 
                     
 **Exclude users:** If you like to exclude some users from receiving the e-mails, please select them.                  
                          
